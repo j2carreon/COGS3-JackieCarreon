@@ -1,0 +1,159 @@
+/* COGS3 studyBuddy specific styles go here. */
+
+.container-fluid {
+    padding: 3% 15%;
+}
+
+.col-lg-6 {
+    padding: 10%;
+    text-align: center;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 3rem;
+    line-height: 1.5;
+    color: #000;
+    text-align: center;
+}
+
+h2 {
+    color: #000;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.5;
+    font-weight: bold;
+    text-align: center;
+}
+
+h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+p {
+    color: #8f8f8f;
+}
+
+/* Navigation bar */
+.navbar {
+    padding: 0 0 4.5rem;
+}
+.navbar-brand {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.navbar-item {
+    padding: 0 18px;
+}
+
+.nav-link {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+}
+
+/*Button*/
+.resume-button {
+    margin:5% 3% 5% 0;
+    position: relative;
+    background-color: rgba(195, 255, 252);
+}
+
+.resume-button {
+    margin:5% 3% 5% 0;
+    position: relative;
+}
+
+
+/* abouts Section */
+#about {
+    padding: 7% 15%;
+    background-color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.about-box {
+    text-align: center;
+    padding: 5%;
+}
+
+.icon {
+    color: rgb(0, 204, 194);
+    margin-bottom: 1rem;
+}
+
+.icon:hover {
+    color: rgb(197, 0, 76);
+}
+
+/* hospitals Section */
+#hospital {
+    text-align: center;
+    background-color: rgb(0, 204, 194);
+}
+
+.carousel-item {
+    padding: 7% 15%;
+}
+
+.hospital-image {
+    width: 210px;
+    height: 200px;
+    border-radius: 10%;
+    margin: 10px;
+    text-align: center;
+    position:relative;
+}
+
+#accredidation {
+    background-color: rgb(0, 204, 194);
+    text-align: center;
+}
+
+.accredidation {
+    width: 100px;
+    height: 50px;
+    margin: 20px 20px 50px;
+}
+
+/* Experience */
+#experience {
+    padding: 100px;
+    text-align: center;
+}
+
+.experience-header {
+    color: #000;
+}
+
+.experience-column {
+    padding: 3% 2%;
+}
+
+.hours {
+    color: blue
+}
+
+/* contact */
+#contact {
+    background-color: rgb(0, 204, 194);
+    color: #fff;
+    padding: 7% 15%;
+    text-align: center;
+}
+
+.contact-heading {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 3.5rem;
+    line-height: 1.5;
+}
+
+/* Footer Section */
+#footer {
+    padding: 7% 15%;
+    text-align: center;
+}
+
